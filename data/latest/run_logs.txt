@@ -1,44 +1,44 @@
-Current time (Sydney): 2026-12-09 06:08:41
+Current time (Sydney): 2026-12-10 08:50:17
 
 [1/2] Fetching latest forecast data...
 Accessing AEMO NEMWEB...
 Found 672 files
-Downloading: PUBLIC_PREDISPATCHIS_202612090530_20261209050158.zip
-Successfully fetched 46 records
-  Latest data range: 2026-12-09 05:30:00 ~ 2026-12-10 04:00:00
+Downloading: PUBLIC_PREDISPATCHIS_202612100800_20261210073135.zip
+Successfully fetched 41 records
+  Latest data range: 2026-12-10 08:00:00 ~ 2026-12-11 04:00:00
 
 [2/2] Fetching historical forecast data...
-  Need to fill gap: 2026-12-09 00:00:00 ~ 2026-12-09 06:08:41.037900
+  Need to fill gap: 2026-12-10 00:00:00 ~ 2026-12-10 08:50:17.936628
 Found 672 files on server
-  Earliest: 2026-11-25 06:00:00
-  Latest: 2026-12-09 05:30:00
-  Looking for file to cover: 2026-12-09 00:00:00 ~ 2026-12-09 06:08:41.037900
-Selected: PUBLIC_PREDISPATCHIS_202612082300_20261208223235.zip
-  Target time: 2026-12-08 23:00:00
-  Forecast covers until: ~2026-12-10 15:00:00
+  Earliest: 2026-11-26 08:30:00
+  Latest: 2026-12-10 08:00:00
+  Looking for file to cover: 2026-12-10 00:00:00 ~ 2026-12-10 08:50:17.936628
+Selected: PUBLIC_PREDISPATCHIS_202612092300_20261209223155.zip
+  Target time: 2026-12-09 23:00:00
+  Forecast covers until: ~2026-12-11 15:00:00
 Fetched 59 records from historical file
-  Time range: 2026-12-08 23:00:00 ~ 2026-12-10 04:00:00
+  Time range: 2026-12-09 23:00:00 ~ 2026-12-11 04:00:00
 
 Merging data...
-  Combined 59 historical + 46 latest records
+  Combined 59 historical + 41 latest records
 
 ✓ Final data statistics:
-  Historical: 13 records
-  Forecast: 44 records
+  Historical: 18 records
+  Forecast: 39 records
   Total: 57 records (28.5 hours)
-  Time range: 2026-12-09 00:00:00 ~ 2026-12-10 04:00:00
+  Time range: 2026-12-10 00:00:00 ~ 2026-12-11 04:00:00
 
 ⚠ Warning: Data coverage (28.5h) is less than expected 48h
   Optimization will still run with available data
-Daily targets (sample): {'2026-12-09': 60.0, '2026-12-10': 45.0}
+Daily targets (sample): {'2026-12-10': 60.0, '2026-12-11': 45.0}
 Starting optimization...
 Time interval: 30 minutes
 Total 2 days of data
-⚠ Removing 2026-12-10: Only 4.5h data (4.5h usable), need 6.0h minimum
+⚠ Removing 2026-12-11: Only 4.5h data (4.5h usable), need 6.0h minimum
 Removing 1 incomplete day(s) from optimization
 Remaining: 1 day(s), 48 time steps (24.0h)
 Restricted slots: 8
 Building optimization model...
-  2026-12-09: Target = 60.0 ML
+  2026-12-10: Target = 60.0 ML
 Solving...
 Solution found!
