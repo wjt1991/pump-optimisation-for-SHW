@@ -1,33 +1,33 @@
-Current time (Sydney): 2026-12-18 00:51:27
+Current time (Sydney): 2026-12-19 00:28:27
 
 [1/2] Fetching latest forecast data...
 Accessing AEMO NEMWEB...
 Found 672 files
-Downloading: PUBLIC_PREDISPATCHIS_202612180000_20261217233203.zip
-Successfully fetched 57 records
-  Latest data range: 2026-12-18 00:00:00 ~ 2026-12-19 04:00:00
+Downloading: PUBLIC_PREDISPATCHIS_202612182330_20261218230223.zip
+Successfully fetched 58 records
+  Latest data range: 2026-12-18 23:30:00 ~ 2026-12-20 04:00:00
 
 [2/2] Latest file already covers today's start - skipping historical fetch
 
 Merging data...
 
 ✓ Final data statistics:
-  Historical: 2 records
-  Forecast: 55 records
+  Historical: 1 records
+  Forecast: 56 records
   Total: 57 records (28.5 hours)
-  Time range: 2026-12-18 00:00:00 ~ 2026-12-19 04:00:00
+  Time range: 2026-12-19 00:00:00 ~ 2026-12-20 04:00:00
 
 ⚠ Warning: Data coverage (28.5h) is less than expected 48h
   Optimization will still run with available data
-Daily targets (sample): {'2026-12-18': 60.0, '2026-12-19': 45.0}
+Daily targets (sample): {'2026-12-19': 60.0, '2026-12-20': 45.0}
 Starting optimization...
 Time interval: 30 minutes
 Total 2 days of data
-⚠ Removing 2026-12-19: Only 4.5h data (4.5h usable), need 6.0h minimum
+⚠ Removing 2026-12-20: Only 4.5h data (4.5h usable), need 6.0h minimum
 Removing 1 incomplete day(s) from optimization
 Remaining: 1 day(s), 48 time steps (24.0h)
-Restricted slots: 8
+Restricted slots: 0
 Building optimization model...
-  2026-12-18: Target = 60.0 ML
+  2026-12-19: Target = 60.0 ML
 Solving...
 Solution found!
