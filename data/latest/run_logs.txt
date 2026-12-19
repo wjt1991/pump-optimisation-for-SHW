@@ -1,33 +1,39 @@
-Current time (Sydney): 2026-12-19 00:28:27
+Current time (Sydney): 2026-12-19 23:50:09
 
 [1/2] Fetching latest forecast data...
 Accessing AEMO NEMWEB...
 Found 672 files
-Downloading: PUBLIC_PREDISPATCHIS_202612182330_20261218230223.zip
-Successfully fetched 58 records
-  Latest data range: 2026-12-18 23:30:00 ~ 2026-12-20 04:00:00
+Downloading: PUBLIC_PREDISPATCHIS_202612192300_20261219223213.zip
+Successfully fetched 59 records
+  Latest data range: 2026-12-19 23:00:00 ~ 2026-12-21 04:00:00
 
-[2/2] Latest file already covers today's start - skipping historical fetch
+[2/2] Fetching historical forecast data...
+  Need to fill gap: 2026-12-19 00:00:00 ~ 2026-12-19 23:50:09.542084
+Found 672 files on server
+  Earliest: 2026-12-05 23:30:00
+  Latest: 2026-12-19 23:00:00
+  Looking for file to cover: 2026-12-19 00:00:00 ~ 2026-12-19 23:50:09.542084
+Selected: PUBLIC_PREDISPATCHIS_202612182300_20261218223224.zip
+  Target time: 2026-12-18 23:00:00
+  Forecast covers until: ~2026-12-20 15:00:00
+Fetched 59 records from historical file
+  Time range: 2026-12-18 23:00:00 ~ 2026-12-20 04:00:00
 
 Merging data...
+  Combined 59 historical + 59 latest records
 
 ✓ Final data statistics:
-  Historical: 1 records
-  Forecast: 56 records
-  Total: 57 records (28.5 hours)
-  Time range: 2026-12-19 00:00:00 ~ 2026-12-20 04:00:00
-
-⚠ Warning: Data coverage (28.5h) is less than expected 48h
-  Optimization will still run with available data
+  Historical: 48 records
+  Forecast: 48 records
+  Total: 96 records (48.0 hours)
+  Time range: 2026-12-19 00:00:00 ~ 2026-12-20 23:30:00
 Daily targets (sample): {'2026-12-19': 60.0, '2026-12-20': 45.0}
 Starting optimization...
 Time interval: 30 minutes
 Total 2 days of data
-⚠ Removing 2026-12-20: Only 4.5h data (4.5h usable), need 6.0h minimum
-Removing 1 incomplete day(s) from optimization
-Remaining: 1 day(s), 48 time steps (24.0h)
 Restricted slots: 0
 Building optimization model...
   2026-12-19: Target = 60.0 ML
+  2026-12-20: Target = 45.0 ML
 Solving...
 Solution found!
