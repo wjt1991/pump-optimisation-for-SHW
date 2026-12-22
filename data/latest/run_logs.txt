@@ -1,44 +1,33 @@
-Current time (Sydney): 2026-12-22 03:20:53
+Current time (Sydney): 2026-12-23 01:40:32
 
 [1/2] Fetching latest forecast data...
 Accessing AEMO NEMWEB...
 Found 672 files
-Downloading: PUBLIC_PREDISPATCHIS_202612220230_20261222020143.zip
-Successfully fetched 52 records
-  Latest data range: 2026-12-22 02:30:00 ~ 2026-12-23 04:00:00
+Downloading: PUBLIC_PREDISPATCHIS_202612230100_20261223003200.zip
+Successfully fetched 55 records
+  Latest data range: 2026-12-23 01:00:00 ~ 2026-12-24 04:00:00
 
-[2/2] Fetching historical forecast data...
-  Need to fill gap: 2026-12-22 00:00:00 ~ 2026-12-22 03:20:53.371565
-Found 672 files on server
-  Earliest: 2026-12-08 03:00:00
-  Latest: 2026-12-22 02:30:00
-  Looking for file to cover: 2026-12-22 00:00:00 ~ 2026-12-22 03:20:53.371565
-Selected: PUBLIC_PREDISPATCHIS_202612212300_20261221223154.zip
-  Target time: 2026-12-21 23:00:00
-  Forecast covers until: ~2026-12-23 15:00:00
-Fetched 59 records from historical file
-  Time range: 2026-12-21 23:00:00 ~ 2026-12-23 04:00:00
+[2/2] Latest file already covers today's start - skipping historical fetch
 
 Merging data...
-  Combined 59 historical + 52 latest records
 
 ✓ Final data statistics:
-  Historical: 7 records
-  Forecast: 50 records
-  Total: 57 records (28.5 hours)
-  Time range: 2026-12-22 00:00:00 ~ 2026-12-23 04:00:00
+  Historical: 2 records
+  Forecast: 53 records
+  Total: 55 records (27.5 hours)
+  Time range: 2026-12-23 01:00:00 ~ 2026-12-24 04:00:00
 
-⚠ Warning: Data coverage (28.5h) is less than expected 48h
+⚠ Warning: Data coverage (27.5h) is less than expected 48h
   Optimization will still run with available data
-Daily targets (sample): {'2026-12-22': 60.0, '2026-12-23': 45.0}
+Daily targets (sample): {'2026-12-23': 60.0, '2026-12-24': 45.0}
 Starting optimization...
 Time interval: 30 minutes
 Total 2 days of data
-⚠ Removing 2026-12-23: Only 4.5h data (4.5h usable), need 6.0h minimum
+⚠ Removing 2026-12-24: Only 4.5h data (4.5h usable), need 6.0h minimum
 Removing 1 incomplete day(s) from optimization
-Remaining: 1 day(s), 48 time steps (24.0h)
+Remaining: 1 day(s), 46 time steps (23.0h)
 Restricted slots: 8
 Building optimization model...
-  2026-12-22: Target = 60.0 ML
+  2026-12-23: Target = 60.0 ML
 Solving...
 Solution found!
